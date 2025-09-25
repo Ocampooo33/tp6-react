@@ -1,0 +1,102 @@
+.tp6-container {
+  font-family: Arial, sans-serif;
+}
+
+.tp6-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #4f46e5;
+  color: white;
+  padding: 10px;
+}
+
+.menu-btn, .new-btn {
+  background: white;
+  color: #4f46e5;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.tp6-menu {
+  position: fixed;
+  top: 0;
+  left: -200px;
+  width: 200px;
+  height: 100%;
+  background: #fff;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.3);
+  transition: left 0.3s ease;
+  padding: 10px;
+}
+
+.tp6-menu.open {
+  left: 0;
+}
+
+.tp6-menu ul {
+  list-style: none;
+  padding: 0;
+}
+
+.tp6-menu li {
+  margin-bottom: 10px;
+}
+
+.tp6-main {
+  padding: 20px;
+}
+
+.reserva {
+  background: white;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: red;
+  font-size: 18px;
+}
+
+/* Modal */
+.tp6-modal {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tp6-modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-form label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.modal-form input {
+  width: 100%;
+  padding: 5px;
+}
